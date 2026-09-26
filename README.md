@@ -4,7 +4,6 @@
 - 🛠️ I work as a design-centric frontend-heavy Full stack developer. Mostly using Next.js, TailwindCSS, TypeScript, React Native, Node.js.
 - 💡 Interested in cross-platform applications, browser extensions, and dynamic website development.
 - 🚀 Currently working on [socialpulze](https://socialpulze.vercel.app/)
-- ✉️ General mails at hello@namanrai.tech
 
 ## 💻 Tech Stack:
 ![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=plastic&logo=next.js&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%231a202c.svg?style=plastic&logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-%23000000.svg?style=plastic&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=plastic&logo=node.js&logoColor=white)
