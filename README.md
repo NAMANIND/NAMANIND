@@ -1,4 +1,5 @@
-![image](https://github.com/NAMANIND/NAMANIND/assets/88327184/67252500-3cfc-4565-95ce-1a45e1dbc01b)
+<img width="14088" height="3528" alt="Group 47 (3)" src="https://github.com/user-attachments/assets/5cbae7ed-3fad-43df-8777-b3b371b6c1e5" />
+
 
 - 👨‍💻 He/Him 📍 Living in Indore, India
 - 🛠️ I work as a design-centric frontend-heavy Full stack developer. Mostly using Next.js, TailwindCSS, TypeScript, React Native, Node.js.
